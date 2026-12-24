@@ -1,7 +1,6 @@
 import * as path from "node:path";
-import { glob } from "tinyglobby";
 import type { ScanOptions, ScanResult } from "@/scan";
-import { isDirExists } from "@/utils/fs";
+import { globSorted, isDirExists } from "@/utils/fs";
 import { populateToScanResult } from "./shared";
 
 export async function scanURLs(options: ScanOptions = {}): Promise<ScanResult> {
@@ -11,11 +10,12 @@ export async function scanURLs(options: ScanOptions = {}): Promise<ScanResult> {
   async function getFiles() {
     const suffix = ext.length > 0 ? `.{${ext.join(",")}}` : "";
 
-    const pagesFiles = await glob(`**/*${suffix}`, {
-      cwd: (await isDirExists(path.join(cwd, "src/pages")))
+    const pagesFiles = await globSorted(
+      `**/*${suffix}`,
+      (await isDirExists(path.join(cwd, "src/pages")))
         ? path.join(cwd, "src/pages")
         : path.join(cwd, "pages"),
-    });
+    );
 
     return pagesFiles.map((file) => {
       const parsed = path.parse(file);

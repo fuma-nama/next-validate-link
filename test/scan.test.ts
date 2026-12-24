@@ -12,8 +12,8 @@ test("scan router from file system: Next.js app router", async () => {
     {
       "fallbackUrls": [],
       "urls": Map {
-        "/" => {},
         "/another" => {},
+        "/" => {},
       },
     }
   `);
@@ -89,9 +89,9 @@ test("scan router from file system: Waku", async () => {
         },
       ],
       "urls": Map {
+        "/docs" => {},
         "/" => {},
         "/page" => {},
-        "/docs" => {},
       },
     }
   `);
@@ -150,10 +150,10 @@ test("scan router from file system: Nuxt", async () => {
         },
       ],
       "urls": Map {
-        "/" => {},
         "/docs/test" => {
           "value": "test",
         },
+        "/" => {},
       },
     }
   `);
@@ -186,9 +186,9 @@ test("scan router from file system: TanStack Start", async () => {
       ],
       "urls": Map {
         "/about" => {},
+        "/docs" => {},
         "/" => {},
         "/static.json" => {},
-        "/docs" => {},
       },
     }
   `);
