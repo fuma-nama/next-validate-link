@@ -1,13 +1,13 @@
 import * as path from "node:path";
 import type { ScanResult } from "@/scan";
 import { type PathToUrl, readFileFromPath } from "./sample";
+import { type ExternalLinkConfig, externalLink } from "./utils/external-link";
 import { isFileExists } from "./utils/fs";
 import { resolveUrl } from "./utils/url";
 import {
   createMarkdownValidator,
   type MarkdownConfig,
 } from "./validate/markdown";
-import { externalLink, type ExternalLinkConfig } from "./utils/external-link";
 
 export interface ValidateResult {
   file: string;

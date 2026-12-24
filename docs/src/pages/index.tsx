@@ -1,8 +1,8 @@
-import { Link } from "fumapress/client";
-import { buttonVariants } from "fumadocs-ui/components/ui/button";
-import { CodeBlock } from "../../components/codeblock";
-import packageJson from "../../../package.json";
 import { cn } from "cnfast";
+import { buttonVariants } from "fumadocs-ui/components/ui/button";
+import { Link } from "fumapress/client";
+import packageJson from "../../../package.json";
+import { CodeBlock } from "../../components/codeblock";
 
 const version = packageJson.version;
 

@@ -1,11 +1,11 @@
+import { SponsorsMarquee } from "@fumari/sponsors";
+import { defineDocs } from "fumadocs-mdx/macro";
 import { defineConfig } from "fumapress";
 import { fumadocsMdx } from "fumapress/adapters/mdx";
 import { metaSchema, pageSchema } from "fumapress/adapters/mdx/schema";
 import { createHomeLayout } from "fumapress/layouts/home";
 import { createNotebookLayoutPage } from "fumapress/layouts/notebook";
 import { linkValidationPlugin } from "fumapress/plugins/link-validation";
-import { defineDocs } from "fumadocs-mdx/macro";
-import { SponsorsMarquee } from "@fumari/sponsors";
 
 const docs = defineDocs({
   dir: "content/docs",
