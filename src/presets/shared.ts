@@ -158,10 +158,12 @@ export function populate(
  * ```
  */
 export function populateToScanResult(
-  segments: string[],
+  file: string,
   options: ScanOptions,
   result: ScanResult,
 ) {
+  // on Windows, globs return `/` while `node:path` gives `\`
+  const segments = file.length === 0 ? [] : file.split(/[\\/]/);
   const out = populate(segments, options);
 
   for (const entry of out) {

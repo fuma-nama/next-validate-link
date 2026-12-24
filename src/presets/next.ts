@@ -54,11 +54,7 @@ export async function scanURLs(options: ScanOptions = {}): Promise<ScanResult> {
   const files = await getFiles();
 
   for (const file of files) {
-    populateToScanResult(
-      file.length === 0 ? [] : file.split(path.sep),
-      options,
-      result,
-    );
+    populateToScanResult(file, options, result);
   }
 
   return result;

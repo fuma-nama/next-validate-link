@@ -193,3 +193,15 @@ test("scan router from file system: TanStack Start", async () => {
     }
   `);
 });
+
+test("split pages on both path separators", async () => {
+  const urls = await scanURLs({
+    preset: "astro",
+    pages: ["docs/[...slug]", "blog\\[slug]"],
+  });
+
+  expect(urls.fallbackUrls.map(({ url }) => url.source)).toEqual([
+    "^\\/docs\\/(.+)$",
+    "^\\/blog\\/(.+)$",
+  ]);
+});

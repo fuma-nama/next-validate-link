@@ -27,7 +27,7 @@ export async function scanURLs(
   const result: ScanResult = { urls: new Map(), fallbackUrls: [] };
 
   for (const file of await getFiles()) {
-    populateToScanResult(file.split("/"), options, result);
+    populateToScanResult(file, options, result);
   }
 
   return result;
