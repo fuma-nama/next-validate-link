@@ -1,3 +1,13 @@
+## next-validate-link@1.6.8
+
+### Scan routes in a stable order
+
+When multiple dynamic routes match a link, the same one is always used to validate its hash and query.
+
+### Fix nested routes on Windows
+
+`scanURLs` no longer reads routes like `docs/[...slug]` and `(home)/about` as literal URLs on Windows.
+
 ## next-validate-link@1.6.7
 
 ### Bump deps

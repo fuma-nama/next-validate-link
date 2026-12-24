@@ -1,6 +1,6 @@
 {
   "name": "next-validate-link",
-  "version": "1.6.7",
+  "version": "1.6.8",
   "description": "An utility to validate links in markdown file",
   "keywords": [
     "NextJs",

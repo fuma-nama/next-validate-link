@@ -1,10 +1,14 @@
 core:changelogs:
-  - content: "---\npackages:\n  npm:next-validate-link:\n    type: patch\n---\n\n## Bump deps\n"
-    filename: 2026-08-04-mseg3ay4.md
+  - content: "---\npackages:\n  npm:next-validate-link:\n    type: patch\n---\n\n### Scan routes in a stable order\n\nWhen multiple dynamic routes match a link, the same one is always used to validate its hash and query.\n"
+    filename: 2026-12-24-stable-route-order.md
+    v: 0.0.0
+  - content: "---\npackages:\n  npm:next-validate-link:\n    type: patch\n---\n\n### Fix nested routes on Windows\n\n`scanURLs` no longer reads routes like `docs/[...slug]` and `(home)/about` as literal URLs on Windows.\n"
+    filename: 2026-12-24-windows-nested-routes.md
     v: 0.0.0
 core:packages:
   - changelogIds:
-      - 2026-08-04-mseg3ay4.md
+      - 2026-12-24-stable-route-order.md
+      - 2026-12-24-windows-nested-routes.md
     id: npm:next-validate-link
     updated: true
 npm:packages:
